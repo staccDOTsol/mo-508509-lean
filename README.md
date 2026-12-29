@@ -1,3 +1,5 @@
+> **Support independent research (one-time or monthly):** [Sponsor on GitHub Sponsors](https://github.com/sponsors/staccDOTsol)
+
 # MathOverflow 508509 (Lean 4.37.1)
 
 Standalone, zero-import Lean `4.37.1` formalization targeting `google-deepmind/formal-conjectures#12828` (MathOverflow 508509: pairs `(a, p)` with `p` prime, `1 < a < p - 1`, and multiplicative order `5` modulo `p^2`).
